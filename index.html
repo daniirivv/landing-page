@@ -7,21 +7,26 @@
     <title>Document</title>
 </head>
 <body>
-    <header>
+    <header class="flex-container">
         <img class="header__logo" src="/media/header-logo.png" alt="header-logo">
-        <nav class="header__links">
-            <ul>
-                <li><a href=""></a></li>
-                <li><a href=""></a></li>
-                <li><a href=""></a></li>
+        <nav>
+            <ul class="header__links flex-container">
+                <li><a href="/index.html">One link</a></li>
+                <li><a href="/index.html">Other link</a></li>
+                <li><a href="/index.html">Another link</a></li>
             </ul>
         </nav>
     </header>
-    <section class="one">
-        <h1>H1 Title</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit quas perspiciatis inventore recusandae. Molestias vitae facilis consectetur ratione beatae blanditiis officia voluptate velit, sint ullam magnam dolor cupiditate veniam! Officiis.</p>
-        <button type="button">Button</button>
-        <img src="/media/main-image.png" alt="Main image">
+    <section class=" flex-container one">
+        <div class="inline-block one__right-content">
+            <h1>H1 Title</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit quas perspiciatis inventore recusandae. Molestias vitae facilis consectetur ratione beatae blanditiis officia voluptate velit, sint ullam magnam dolor cupiditate veniam! Officiis.</p>
+            <button class="signup-button" type="button">Button</button>
+        </div>
+        <div class="placeholder">
+            <img class="inline-block" src="/media/main-image.png" alt="Main image">
+        </div>
+        
     </section>
     <section class="two">
         <h2>H2 Title</h2>
