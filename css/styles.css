@@ -19,7 +19,7 @@ h1, h2, h3, p {
 }
 
 .content {
-    margin: 0 180px;
+    margin: 0 120px;
 }
 
 header, .one {
@@ -33,7 +33,6 @@ header{
 }
 
 header .flex-container {
-    
     justify-content: space-between;
 }
 
@@ -47,8 +46,6 @@ nav ul li {
     list-style: none;
 }
 
-nav ul li a,
-
 nav ul li a {
     color: #e5e7eb;
     font-size: 18px;
@@ -57,21 +54,21 @@ nav ul li a {
 
 section {
     width: 100%;
+    padding: 80px 120px;
+}
+
+section .content {
+    margin: 0;
 }
 
 .one .flex-container{
     justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 24px;
+    align-items: stretch;
+    gap: 16px;
 }
 
-.inline-block {
-    display: inline-block;
-}
-
-.one__right-content{
-    max-width: 50%;
+.one__right-content {
+    flex-basis: 50%;
 }
 
 .one h1{
@@ -87,18 +84,17 @@ section {
 
 .placeholder {
     background-color: grey;
-    width: 480px;
-    max-width: 50%;
-    min-height: 240px;
+    flex-basis: 50%;
     height: auto;
 }
 
 button {
-    padding: 8px 24px;
-    margin: 4px 0;
+    padding: 6px 24px;
+    margin: 8px 0;
     background-color: #3882f6;
     color: white;
     text-align: center;
+    font-weight: 600;
     border: none;
     border-radius: 0.5em;
 }
