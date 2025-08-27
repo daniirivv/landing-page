@@ -18,16 +18,21 @@ h1, h2, h3, p {
     display: flex;
 }
 
-.content {
-    margin: 0 120px;
-}
-
-header, .one {
+header,
+.one,
+footer {
     background-color: #1f2937;
 }
 
+header,
+section,
+footer {
+    padding-left: 200px;
+    padding-right: 200px;
+}
 
-header{
+header,
+footer {
     padding-top: 16px;
     padding-bottom: 16px;
 }
@@ -46,56 +51,137 @@ nav ul li {
     list-style: none;
 }
 
-nav ul li a {
+nav ul li a,
+.one p,
+footer {
     color: #e5e7eb;
     font-size: 18px;
+}
+
+nav ul li a {
     text-decoration: none;
 }
 
 section {
     width: 100%;
-    padding: 80px 120px;
-}
-
-section .content {
-    margin: 0;
+    padding-top: 120px;
+    padding-bottom: 120px;
 }
 
 .one .flex-container{
     justify-content: space-between;
-    align-items: stretch;
-    gap: 16px;
+    gap: 36px;
 }
 
 .one__right-content {
     flex-basis: 50%;
 }
 
-.one h1{
-    font-size: 48px;
-    font-weight: 900;
+.one h1,
+button,
+.four .signup-title{
     color: #f9faf8;
 }
 
-.one p {
+.one h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.one p,
+nav ul li a,
+.four p {
     color: #e5e7eb;
     font-size: 18px;
 }
 
-.placeholder {
+.one__placeholder {
     background-color: grey;
     flex-basis: 50%;
     height: auto;
 }
 
-button {
-    padding: 6px 24px;
-    margin: 8px 0;
+.signup-button,
+.four .flex-container {
     background-color: #3882f6;
-    color: white;
-    text-align: center;
-    font-weight: 600;
-    border: none;
-    border-radius: 0.5em;
 }
 
+.centered-text-align {
+    text-align: center;
+}
+
+
+.signup-button {
+    padding: 8px 36px;
+    margin: 8px 0;
+    font-weight: 600;
+    border: none;
+    border-radius: 0.66em;
+}
+
+.two h2,
+.quote,
+.author {
+    color: #1f2937;
+}
+
+.two h2 {
+    margin-bottom: 40px;
+}
+
+.two .flex-container {
+    justify-content: center;
+    gap: 32px;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+.two__placeholder {
+    border: 4px solid #3882f6;
+    border-radius: 1em;
+    width: 164px;
+    height: 164px;
+}
+
+.image__footer {
+    margin-top: 6px;
+    color: grey;
+}
+
+.three {
+    background-color: #e5e7eb;
+}
+
+.quote {
+    font-style: italic;
+    font-weight: 100;
+    font-size: 36px;
+}
+
+.author,
+.signup-title {
+    font-size: 24px;
+}
+
+.author {
+    margin: 12px 12px 0 0;
+    display: block;
+    text-align: right;
+}
+
+.four .flex-container {
+    border-radius: 0.5em;
+    padding: 50px 100px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 36px;
+}
+
+.signup-title {
+    font-weight: bolder;
+}
+
+.signup-button--inverted {
+    border: 2px solid #e5e7eb;
+}
